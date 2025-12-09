@@ -1,0 +1,65 @@
+[
+    {
+        "book_id": 1,
+        "title": "Application of Programming Language",
+        "author": "Prof. Sejan Mohammad Shakil",
+        "total_copies": 5,
+        "available_copies": 5
+    },
+    {
+        "book_id": 2,
+        "title": "The Pragmatic Programmar",
+        "author": "David Thomas",
+        "total_copies": 8,
+        "available_copies": 7
+    },
+    {
+        "book_id": 3,
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "total_copies": 11,
+        "available_copies": 11
+    },
+    {
+        "book_id": 4,
+        "title": "CODE Complete",
+        "author": "Steve McConnell",
+        "total_copies": 7,
+        "available_copies": 7
+    },
+    {
+        "book_id": 5,
+        "title": "Think Like A Programmar ",
+        "author": "V. Anton Spraul",
+        "total_copies": 14,
+        "available_copies": 14
+    },
+    {
+        "book_id": 6,
+        "title": "Python Crash Course ",
+        "author": "Eric Matthes",
+        "total_copies": 9,
+        "available_copies": 9
+    },
+    {
+        "book_id": 7,
+        "title": "REFACTORING ",
+        "author": "Martin Fowler",
+        "total_copies": 10,
+        "available_copies": 10
+    },
+    {
+        "book_id": 8,
+        "title": "Programming Pearls",
+        "author": "Jon Bentley",
+        "total_copies": 4,
+        "available_copies": 4
+    },
+    {
+        "book_id": 9,
+        "title": "Effective Java",
+        "author": "Joshua Bloch",
+        "total_copies": 6,
+        "available_copies": 5
+    }
+]
